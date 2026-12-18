@@ -1,0 +1,3 @@
+[global]
+# Streamlit installed via pip --target misidentifies .deps as a source checkout.
+developmentMode = false
